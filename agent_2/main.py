@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# REQUIRED DEPENDENCIES (populate agent_2/requirements.txt): langgraph>=0.0.20, pandas>=2.0.0, python-dotenv>=1.0.0
 import sys
 import os
 import pandas as pd
