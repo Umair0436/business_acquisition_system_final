@@ -47,7 +47,7 @@ def update_agent_status(agent_num, status):
     st.session_state.agent_status[f'agent_{agent_num}'] = status
     log(f"Agent {agent_num} status: {status}")
 
-def run_agent(agent_num, cwd, description, input_text=None, skip_status_update=False):
+def run_agent(agent_num, cwd, description, input_text=None, skip_status_update=False, env_vars=None):
     """Run an agent and return success status"""
     try:
         if not skip_status_update:
@@ -64,6 +64,10 @@ def run_agent(agent_num, cwd, description, input_text=None, skip_status_update=F
         env = os.environ.copy()
         env['PYTHONIOENCODING'] = 'utf-8'
         env['PYTHONUTF8'] = '1'
+        
+        # Add custom environment variables if provided
+        if env_vars:
+            env.update(env_vars)
         
         # Use -X utf8 flag for Python 3.7+ to force UTF-8 mode
         python_cmd = [sys.executable, "-X", "utf8", "main.py"]
