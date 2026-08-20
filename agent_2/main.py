@@ -1,4 +1,9 @@
 #!/usr/bin/env python3
+# DEPENDENCIES: This agent requires the following packages (agent_2/requirements.txt):
+#   langgraph>=0.0.20
+#   langchain>=0.1.0
+#   pandas>=2.0.0
+#   python-dotenv>=1.0.0
 import sys
 import os
 import pandas as pd
