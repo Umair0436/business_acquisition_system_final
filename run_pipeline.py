@@ -105,20 +105,12 @@ def run_agent_3():
     print("🚀 STARTING AGENT 3: EMAIL OUTREACH")
     print("=" * 70)
 
-    possible_names = ["agent_3", "agent_3_email_outreach", "agent3"]
-    agent3_dir = find_agent_directory(possible_names)
+    agent_dir = "agent_3"
 
-    if not agent3_dir:
-        raise FileNotFoundError("❌ Agent 3 directory not found")
+    if not Path(agent_dir).exists():
+        raise FileNotFoundError("❌ agent_3 folder not found")
 
-    print(f"✓ Found Agent 3 at: {agent3_dir}")
-
-    subprocess.run(
-        [sys.executable, "main.py"],
-        cwd=agent3_dir,
-        check=True
-    )
-
+    subprocess.run([sys.executable, "main.py"], cwd=agent_dir, check=True)
     print("✅ Agent 3 completed")
 
 
