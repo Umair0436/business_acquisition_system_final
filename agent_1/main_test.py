@@ -1,4 +1,9 @@
 #!/usr/bin/env python3
+"""
+TEST MODE ONLY: Generates sample data without real scraping.
+For production use, see agent_1/main.py (called by run_pipeline.py).
+This file is for testing purposes only.
+"""
 import sys
 from pathlib import Path
 import pandas as pd
