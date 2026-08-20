@@ -1,4 +1,9 @@
 #!/usr/bin/env python3
+"""
+DEPRECATED: This file is no longer maintained.
+Use agent_1/main.py instead (called by run_pipeline.py).
+This file exists for reference only.
+"""
 import sys
 from pathlib import Path
 import pandas as pd

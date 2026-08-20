@@ -1,4 +1,11 @@
 #!/usr/bin/env python3
+"""
+CANONICAL ENTRY POINT for Agent 1 (Business Listing Scraper)
+
+This file is called by run_pipeline.py and is the maintained version.
+Do NOT modify main_fixed.py, main_robust.py, or main_test.py - those are
+deprecated variants. All changes should be made to THIS file (main.py).
+"""
 import sys
 from pathlib import Path
 import pandas as pd
